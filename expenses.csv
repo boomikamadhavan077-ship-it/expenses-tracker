@@ -1,0 +1,57 @@
+ID,Date,Category,Amount,Notes,RecurringID
+1,2025-12-09,Food,450.00,food,rec1765286668
+2,2025-12-09,Shopping,400.00,shoping,rec1765286694
+4,2025-12-11,Food,100.00,food,rec1765444533
+5,2025-12-11,Food,120.00,Breakfast,
+6,2025-12-11,Food,200.00,Lunch,
+7,2025-12-11,Food,150.00,Snacks,
+8,2025-12-11,Food,180.00,Dinner,
+9,2025-12-11,Travel,300.00,Taxi ride,
+11,2025-12-13,Food,100.00,food,rec1765611767
+12,2025-11-15,Food,100.00,food (Recurring),rec1765611767
+12,2025-11-16,Food,100.00,food (Recurring),rec1765611767
+12,2025-11-17,Food,100.00,food (Recurring),rec1765611767
+12,2025-11-18,Food,100.00,food (Recurring),rec1765611767
+12,2025-11-19,Food,100.00,food (Recurring),rec1765611767
+12,2025-11-20,Food,100.00,food (Recurring),rec1765611767
+12,2025-11-21,Food,100.00,food (Recurring),rec1765611767
+12,2025-11-22,Food,100.00,food (Recurring),rec1765611767
+12,2025-11-23,Food,100.00,food (Recurring),rec1765611767
+12,2025-11-24,Food,100.00,food (Recurring),rec1765611767
+12,2025-11-25,Food,100.00,food (Recurring),rec1765611767
+12,2025-11-26,Food,100.00,food (Recurring),rec1765611767
+12,2025-11-27,Food,100.00,food (Recurring),rec1765611767
+12,2025-11-28,Food,100.00,food (Recurring),rec1765611767
+12,2025-11-29,Food,100.00,food (Recurring),rec1765611767
+12,2025-11-30,Food,100.00,food (Recurring),rec1765611767
+12,2025-12-01,Food,100.00,food (Recurring),rec1765611767
+12,2025-12-02,Food,100.00,food (Recurring),rec1765611767
+12,2025-12-03,Food,100.00,food (Recurring),rec1765611767
+12,2025-12-04,Food,100.00,food (Recurring),rec1765611767
+12,2025-12-05,Food,100.00,food (Recurring),rec1765611767
+12,2025-12-06,Food,100.00,food (Recurring),rec1765611767
+12,2025-12-07,Food,100.00,food (Recurring),rec1765611767
+12,2025-12-08,Food,100.00,food (Recurring),rec1765611767
+12,2025-12-09,Food,100.00,food (Recurring),rec1765611767
+12,2025-12-10,Food,100.00,food (Recurring),rec1765611767
+12,2025-12-11,Food,100.00,food (Recurring),rec1765611767
+12,2025-12-12,Food,100.00,food (Recurring),rec1765611767
+12,2025-12-13,Food,100.00,food (Recurring),rec1765611767
+13,2025-12-14,Food,100.00,food (Recurring),rec1765611767
+13,2025-12-15,Food,100.00,food (Recurring),rec1765611767
+13,2025-12-16,Food,100.00,food (Recurring),rec1765611767
+13,2025-12-17,Food,100.00,food (Recurring),rec1765611767
+13,2025-12-18,Food,100.00,food (Recurring),rec1765611767
+13,2025-12-19,Food,100.00,food (Recurring),rec1765611767
+14,2025-12-19,Food,500.00,food,rec1766126328
+15,2025-12-20,Food,100.00,food (Recurring),rec1765611767
+15,2025-12-21,Food,100.00,food (Recurring),rec1765611767
+15,2025-12-22,Food,100.00,food (Recurring),rec1765611767
+15,2025-12-23,Food,100.00,food (Recurring),rec1765611767
+15,2025-12-24,Food,100.00,food (Recurring),rec1765611767
+15,2025-12-25,Food,100.00,food (Recurring),rec1765611767
+15,2025-12-26,Food,100.00,food (Recurring),rec1765611767
+15,2025-12-27,Food,100.00,food (Recurring),rec1765611767
+15,2025-12-28,Food,100.00,food (Recurring),rec1765611767
+15,2025-12-29,Food,100.00,food (Recurring),rec1765611767
+15,2025-12-30,Food,100.00,food (Recurring),rec1765611767
